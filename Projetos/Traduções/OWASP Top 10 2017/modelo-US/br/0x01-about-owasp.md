@@ -2,7 +2,7 @@
 
 ## Sobre a OWASP
 
-O Open Web Application Security Project (OWASP) é uma comunidade aberta dedicada a permitir que as organizações desenvolvam, compram e mantenham aplicativos e API que possam ser confiáveis.
+O Open Worldwide Application Security Project (OWASP) é uma comunidade aberta dedicada a permitir que as organizações desenvolvam, compram e mantenham aplicativos e API que possam ser confiáveis.
 
 Na OWASP você encontrará livre e aberto:
 
